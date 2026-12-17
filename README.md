@@ -229,7 +229,6 @@ and a push token — and nothing is sold. The full policy is at
 ## Download & install
 
 - **App page:** [firmledger.co.ke/android-app](https://firmledger.co.ke/android-app)
-- **Direct download:** [download.firmledger.co.ke/android/firmledger-android.apk](https://download.firmledger.co.ke/android/firmledger-android.apk)
 - **Release page:** [github.com/firmledger-ke/firmledger-android/releases](https://github.com/firmledger-ke/firmledger-android/releases)
 
 Requires Android 7.0 (API 24) or newer. Open the downloaded APK on your phone
